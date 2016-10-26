@@ -1,4 +1,1 @@
-
-### API Specification
-
-#### [Version 1](spec-api-v1)
+Welcome to the wiki!

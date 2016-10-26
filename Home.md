@@ -1,4 +1,4 @@
 
 ### API Specification
 
-#### [Version 1](spec/api/v1)
+#### [Version 1](spec-api-v1)
